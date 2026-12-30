@@ -120,7 +120,7 @@ Hermes skills are Markdown files with a bit of frontmatter. The one in [`skills/
 
    ```bash
    cat >> ~/.hermes/.env << 'EOF'
-   HA_URL=http://192.168.0.199:8123
+   HA_URL=http://<home-assistant-ip>:8123
    HA_TOKEN=<paste token here>
    EOF
    chmod 600 ~/.hermes/.env
